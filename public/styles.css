@@ -313,7 +313,8 @@ main > [data-view]:not([data-view="home"]):not(#services) { min-height: calc(100
 .about-sign { font-family: var(--display); font-size: 1.2rem; color: var(--forest); margin-top: 1.4em; }
 
 /* Area */
-.area-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; }
+.area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.area-grid .area-card.primary { grid-column: 1 / -1; }
 .area-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
 .area-card-title { font-size: 1.35rem; }
 .area-card.primary { background: var(--forest); border-color: var(--forest); }
