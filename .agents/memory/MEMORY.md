@@ -1,1 +1,1 @@
-- [Home-screen icon setup](home-screen-icon-sizes.md) — use an opaque root 180px Apple icon with a cache-busting query and 192px/512px manifest icons.
+- [Home-screen icon setup](home-screen-icon-sizes.md) — use an opaque root 180px icon and confirm the exact public URL being tested.
