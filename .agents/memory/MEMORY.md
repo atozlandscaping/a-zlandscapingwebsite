@@ -1,1 +1,1 @@
-- [Home-screen icon sizes](home-screen-icon-sizes.md) — keep both 512px and 180px Apple touch icons; the 512px version improves clarity on larger displays.
+- [Home-screen icon setup](home-screen-icon-sizes.md) — use a root 180px Apple touch icon plus 192px and 512px manifest icons for device compatibility.
