@@ -14,3 +14,17 @@ mtime_ms = 1796145076556
 storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:6d99b86a-177a-40e8-9c44-6903afa92bb1/1159b562-489d-4ee7-8ea8-1aa877fd99d0/5bf3a820-1d58-4bdf-88f0-e05f7f46a1dd"
 storage_version_token = "1796145135084128"
 content_type = "image/png"
+
+[[outputs]]
+id = "Ka4m-f8A6ZIIkbZjaGGXy"
+uri = "file://public/assets/apple-touch-icon-512.png"
+type = "image"
+title = "High-resolution home-screen icon"
+description = "512×512 Apple touch icon from the uploaded logo; the phone number and email remain cropped out."
+logical_id = "48388728-e82e-473e-8434-d5400cf0f7fe"
+content_hash = "sha256:2ba77b9875dc53c168b8030aff49b6df1eb073b3c8f8da24a99b3a8c87951cb7"
+size = 160032
+mtime_ms = 1796145259748
+storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:6d99b86a-177a-40e8-9c44-6903afa92bb1/48388728-e82e-473e-8434-d5400cf0f7fe/4c0bad43-ad7b-4678-b5b0-2dc03af76d6b"
+storage_version_token = "1796145319561514"
+content_type = "image/png"
