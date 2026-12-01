@@ -1,1 +1,1 @@
-- [Home-screen icon setup](home-screen-icon-sizes.md) — use a root 180px Apple touch icon plus 192px and 512px manifest icons for device compatibility.
+- [Home-screen icon setup](home-screen-icon-sizes.md) — use an opaque root 180px Apple icon with a cache-busting query and 192px/512px manifest icons.
