@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "U7NNrG4grW6cvKmUow3by"
+uri = "file://public/assets/apple-touch-icon.png"
+type = "image"
+title = "Apple touch icon"
+description = "Square A–Z Landscaping home-screen icon cropped from the uploaded logo without the phone number or email."
+logical_id = "1159b562-489d-4ee7-8ea8-1aa877fd99d0"
+content_hash = "sha256:7502972857e5f0f5505f3be1615286f279b1348a9cc755362087509351418169"
+size = 25737
+mtime_ms = 1796145076556
+storage_uri = "gcs://replit-rams-assets-janeway/rams/assets/repl:6d99b86a-177a-40e8-9c44-6903afa92bb1/1159b562-489d-4ee7-8ea8-1aa877fd99d0/5bf3a820-1d58-4bdf-88f0-e05f7f46a1dd"
+storage_version_token = "1796145135084128"
+content_type = "image/png"
