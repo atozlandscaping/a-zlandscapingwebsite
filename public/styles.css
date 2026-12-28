@@ -305,7 +305,7 @@ main > [data-view]:not([data-view="home"]):not(#services) { min-height: calc(100
 /* About */
 .about { background: var(--snow); }
 .about-inner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; }
-.about-logo { background: #fff; border-radius: 20px; padding: 40px; box-shadow: var(--shadow); }
+.about-photo img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: var(--shadow); }
 .about p { color: var(--muted); font-size: 1.03rem; }
 .about strong { color: var(--ink); }
 .about-contact { color: var(--forest-deep) !important; font-weight: 600; margin-top: 1.4em; }
@@ -408,7 +408,7 @@ main > [data-view]:not([data-view="home"]):not(#services) { min-height: calc(100
 
   .wildfire-inner, .about-inner, .contact-inner, .beyond { grid-template-columns: 1fr; gap: 36px; }
   .area-grid, .footer-inner { grid-template-columns: 1fr; }
-  .about-logo { max-width: 460px; }
+  .about-photo { max-width: 460px; }
   .section { padding: 72px 0; }
 }
 
