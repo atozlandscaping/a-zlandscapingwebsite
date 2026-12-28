@@ -364,7 +364,7 @@ main > [data-view]:not([data-view="home"]):not(#services) { min-height: calc(100
 .form-note { margin: 0; text-align: center; }
 
 /* Footer */
-.site-footer { background: #1a3227; border-top: 4px solid var(--aspen); color: rgba(255,255,255,.75); padding: 64px 0 28px; font-size: .93rem; }
+.site-footer { background: #222f36; border-top: 4px solid var(--aspen); color: rgba(255,255,255,.75); padding: 64px 0 28px; font-size: .93rem; }
 .site-footer a { color: #fff; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer p a, .footer-bottom a { display: inline-block; padding: 8px 0; }
