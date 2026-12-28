@@ -61,13 +61,16 @@ const PROJECTS = [
       btn.setAttribute("aria-expanded", String(open));
       btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
-    nav.querySelectorAll("a").forEach((a) =>
-      a.addEventListener("click", () => {
-        nav.classList.remove("open");
-        btn.setAttribute("aria-expanded", "false");
-        btn.setAttribute("aria-label", "Open menu");
-      })
-    );
+    const closeMenu = () => {
+      nav.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", "Open menu");
+    };
+    nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+    // Tapping anywhere outside the open menu closes it
+    document.addEventListener("click", (e) => {
+      if (nav.classList.contains("open") && !nav.contains(e.target) && !btn.contains(e.target)) closeMenu();
+    });
   }
 
   // ----------------------------------------------------------
@@ -116,6 +119,8 @@ const PROJECTS = [
       track.scrollTo({ left: tab.offsetLeft - (track.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
     }
     if (r.target) r.target.scrollIntoView();
+    // On phones, open the new page at the top right away instead of sliding up to it
+    else if (window.matchMedia("(max-width: 880px)").matches) window.scrollTo({ top: 0, behavior: "instant" });
     else window.scrollTo(0, 0);
     updateCall();
   };
@@ -204,6 +209,29 @@ const PROJECTS = [
            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after: ${p.title}">`);
         const range = frame.querySelector(".ba-range");
         range.addEventListener("input", () => frame.style.setProperty("--pos", range.value + "%"));
+
+        // Touch: iPhones only let you grab the slider's tiny handle, so follow the
+        // finger anywhere on the photo. Up/down swipes still scroll the page.
+        if (window.matchMedia("(pointer: coarse)").matches) {
+          let startX = null, dragging = false;
+          const moveTo = (x) => {
+            const r = frame.getBoundingClientRect();
+            range.value = Math.max(0, Math.min(100, ((x - r.left) / r.width) * 100));
+            frame.style.setProperty("--pos", range.value + "%");
+          };
+          frame.addEventListener("pointerdown", (e) => {
+            if (!e.isPrimary) return;
+            startX = e.clientX; dragging = false;
+            if (e.pointerType === "mouse") frame.setPointerCapture(e.pointerId);
+          });
+          frame.addEventListener("pointermove", (e) => {
+            if (startX === null || !e.isPrimary) return;
+            if (!dragging && Math.abs(e.clientX - startX) > 5) dragging = true;
+            if (dragging) moveTo(e.clientX);
+          });
+          frame.addEventListener("pointerup", (e) => { if (startX !== null && e.isPrimary) moveTo(e.clientX); startX = null; });
+          frame.addEventListener("pointercancel", () => { startX = null; });
+        }
       } else {
         frame.insertAdjacentHTML("beforeend",
           `<div class="ba-switch" role="group" aria-label="Show before or after">
